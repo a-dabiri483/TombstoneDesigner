@@ -1,0 +1,25 @@
+# Built application files
+/build/
+/app/build/
+
+# Gradle
+/.gradle/
+**/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IntelliJ
+.idea/
+*.iml
+
+# Android Studio captures
+.captures/
+
+# Keystore files
+*.jks
+
+# Misc
+*.log
+*.tmp
+*.bak
